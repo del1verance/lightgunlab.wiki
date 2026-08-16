@@ -28,7 +28,7 @@ Everything the stock picker does runs through public Blueprint API — so a resk
 5. Confirm's finale: **Start Range Session** — seizes control for every seat *and* starts per-device aim routing, exactly what the stock confirm does. Then close your UI.
 6. Persistence: **Save Settings** when leaving.
 
-> **Version note:** **Start Range Session** (and the per-player input events of [[guide 6|Blueprint-06-Two-Players]]) are Blueprint-exposed on `main` since commit `42ffe9d`, shipping with the next release. On v1.0.2 binaries they're C++-only — there, hand the last click to the stock picker (**Show Startup Panel** from your beautiful menu, stock panel just for confirm).
+> **Version note:** **Start Range Session** (and the per-player input events of [[guide 6|Blueprint-06-Two-Players]]) are Blueprint-exposed since **v1.0.3**. On v1.0.2 binaries they're C++-only — there, hand the last click to the stock picker (**Show Startup Panel** from your beautiful menu, stock panel just for confirm).
 
 ## Reskinning the range
 

@@ -29,7 +29,7 @@ Get it with **Get LightgunSubsystem** ([[guide 1|Blueprint-01-Getting-the-Subsys
 | **Start Range Session** ⁺ | `()` | What the picker's confirm calls: game control for every active seat + raw router start/stop to match the session. A custom picker's confirm ends with this ([[guide 5|Blueprint-05-Host-Game-Confirm]]). |
 | **Get Aim For Player** ⁺ | `(Player Index) → bool, Out Desktop Px` *pure* | Latest per-device aim in desktop pixels; false until the seat's device has aimed this session. Cleared when the session stops. |
 
-⁺ Blueprint-exposed on `main` since commit `42ffe9d` (next release); C++-only in the v1.0.2 binaries. *Still C++ only*: `GetRawRouter()` — the native router delegates for C++ consumers ([[guide 6|Blueprint-06-Two-Players]]).
+⁺ Added in v1.0.3; C++-only in the v1.0.2 binaries. *Still C++ only*: `GetRawRouter()` — the native router delegates for C++ consumers ([[guide 6|Blueprint-06-Two-Players]]).
 
 ### Control lifecycle
 
@@ -84,7 +84,7 @@ Get it with **Get LightgunSubsystem** ([[guide 1|Blueprint-01-Getting-the-Subsys
 | **On Gun Trigger Pulled** ⁺ | `Player Index`, `Desktop Px` | Trigger on the player's own device; position = press-time aim. |
 | **On Gun Reload Requested** ⁺ | `Player Index`, `Reason` | Non-trigger gun button or correlated key (desk keyboard → P1). |
 
-⁺ On `main` since commit `42ffe9d` (next release); absent from the v1.0.2 binaries.
+⁺ Added in v1.0.3; absent from the v1.0.2 binaries.
 
 ## ULightgunWeapon
 

@@ -33,7 +33,7 @@ Not directly — but through [[Outputs mode|Outputs-Mode]] the game emits the MA
 
 ## Can I skip the plugin's picker entirely?
 
-Yes. Selection, control, feedback, and events are all Blueprint-callable, and since commit `42ffe9d` on `main` (shipping with the next release) so are the last two pieces: the confirm finale **Start Range Session** (game control for all seats + per-device aim routing) and the per-player input streams (**On Gun Aim** / **On Gun Trigger Pulled** / **On Gun Reload Requested**, plus polled **Get Aim For Player**). Your own UI can fully replace the stock picker — recipe in [[guide 8|Blueprint-08-Reskinning-Panels]], input wiring in [[guide 6|Blueprint-06-Two-Players]]. On the v1.0.2 binaries those two pieces are still C++-only; keep the stock picker in the loop there.
+Yes. Selection, control, feedback, and events are all Blueprint-callable, and since **v1.0.3** so are the last two pieces: the confirm finale **Start Range Session** (game control for all seats + per-device aim routing) and the per-player input streams (**On Gun Aim** / **On Gun Trigger Pulled** / **On Gun Reload Requested**, plus polled **Get Aim For Player**). Your own UI can fully replace the stock picker — recipe in [[guide 8|Blueprint-08-Reskinning-Panels]], input wiring in [[guide 6|Blueprint-06-Two-Players]]. On the v1.0.2 binaries those two pieces are still C++-only; keep the stock picker in the loop there.
 
 ## Where do settings and logs live?
 

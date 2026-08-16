@@ -63,7 +63,7 @@ One engine-specific wrinkle: raw input registration is per-process, and the edit
 
 **Start Range Session** is what the picker's confirm buttons actually do: enter game control for every active seat, update the Sinden border, and start (or stop) the raw router to match the session — running for 2P and for 1P-with-a-gun, absent for mouse-only 1P. It does **not** open the range; `bShowRangeOnConfirm` decides that separately. While the session runs, the router's per-device streams also mirror onto the subsystem's Blueprint events (**On Gun Aim** / **On Gun Trigger Pulled** / **On Gun Reload Requested** — [[guide 6|Blueprint-06-Two-Players]]).
 
-> **Version note:** **Start Range Session** and the three input events are Blueprint-exposed on `main` since commit `42ffe9d` (they ship with the next release). On the v1.0.2 binaries they're C++-only — there, keep the stock picker in the loop for confirm. See [[guide 5|Blueprint-05-Host-Game-Confirm]].
+> **Version note:** **Start Range Session** and the three input events are Blueprint-exposed since **v1.0.3**. On the v1.0.2 binaries they're C++-only — there, keep the stock picker in the loop for confirm. See [[guide 5|Blueprint-05-Host-Game-Confirm]].
 
 ## Hot-plug and the disconnect contract
 

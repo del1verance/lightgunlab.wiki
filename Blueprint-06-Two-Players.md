@@ -41,7 +41,7 @@ You'll rarely call them raw: construct **two** `ULightgunWeapon`s ([[guide 3|Blu
 
 ## Per-player input in Blueprint
 
-*(Blueprint-exposed on `main` since commit `42ffe9d`, shipping with the next release — on v1.0.2 binaries only the C++ router at the end of this section exists.)*
+*(Blueprint-exposed since **v1.0.3** — on v1.0.2 binaries only the C++ router at the end of this section exists.)*
 
 The per-device **input streams** — which gun is aiming where, whose trigger pulled — mirror onto three BlueprintAssignable subsystem events while a gun session runs (after confirm / **Start Range Session**; mouse-only 1P streams nothing and keeps normal input):
 

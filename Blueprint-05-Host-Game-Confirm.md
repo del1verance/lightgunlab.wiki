@@ -23,7 +23,7 @@ With the range suppressed, the picker's confirm is not a no-op — it's the mome
 
 The two-player confirm button even relabels itself to match the posture: **Start two-player range** when the range will open, **Confirm two players** when it won't.
 
-> **Building your own picker instead?** Step 2 used to be the blocker: `StartRangeSession()` was C++-only in v1.0.2. It's now BlueprintCallable (on `main` since commit `42ffe9d`; ships with the next release) — call **Start Range Session** after applying your selections and your own UI fully replaces the stock confirm. On v1.0.2 binaries, keep the stock picker in the loop (reskinning notes: [[guide 8|Blueprint-08-Reskinning-Panels]]).
+> **Building your own picker instead?** Step 2 used to be the blocker: `StartRangeSession()` was C++-only through v1.0.2. Since **v1.0.3** it's BlueprintCallable — call **Start Range Session** after applying your selections and your own UI fully replaces the stock confirm. On v1.0.2 binaries, keep the stock picker in the loop (reskinning notes: [[guide 8|Blueprint-08-Reskinning-Panels]]).
 
 ## 3. The surrounding flow
 
